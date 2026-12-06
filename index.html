@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClipForge AI</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="wrap">
+<header><div class="logo">CF</div><div><div class="eyebrow">AUTOMATED CONTENT STUDIO</div><h1>ClipForge <span>AI</span></h1></div><div class="pill">BETA</div></header>
+<section class="hero"><p class="eyebrow">TWITCH → SHORTS</p><h2>Твій стрім.<br><span>Готові нарізки.</span></h2><p class="sub">Завантаж VOD або встав посилання. Система створить вертикальні кліпи 9:16.</p></section>
+<section class="panel"><label for="url">Посилання на Twitch VOD</label><input id="url" type="url" placeholder="https://www.twitch.tv/videos/..." />
+<div class="or">АБО ЗАВАНТАЖ ВІДЕО</div><label class="upload" for="video">＋ <span id="filelabel">Обрати відеофайл MP4 / MOV / MKV</span></label><input id="video" type="file" accept="video/*" hidden>
+<button id="start">ЗНАЙТИ МОМЕНТИ <span>↗</span></button><p class="hint">Публічні VOD можуть бути доступні без входу. Захищені записи можуть не завантажитися.</p></section>
+<section id="progress" class="panel hidden"><div class="statusline"><b>Обробка</b><span id="state">Очікування…</span></div><div class="bar"><i id="bar"></i></div><p class="hint" id="detail">Не закривай сторінку, поки триває обробка.</p></section>
+<section id="results" class="results hidden"><div class="resulthead"><div><p class="eyebrow">EXPORTS</p><h2>Твої кліпи</h2></div><span id="count" class="pill">0 CLIPS</span></div><div id="clips"></div></section>
+<footer>ClipForge AI · Локальна beta-версія · Використовуй відео, на які маєш права.</footer>
+</main><script src="/static/app.js"></script></body></html>
